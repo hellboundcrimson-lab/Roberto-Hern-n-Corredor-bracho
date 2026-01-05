@@ -1,0 +1,7 @@
+{
+  "name": "Cosmic Soul Architect v2",
+  "description": "Advanced esoteric engine based on Alice Bailey's Seven Rays, Qaballah Tree of Life, and Human Design.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
